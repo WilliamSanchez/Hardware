@@ -20959,7 +20959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "_W_SBC:VFBGA200_10X14-5_DT_MRN"
+		(property "Footprint" "_W_SBC:VFBGA200_10X14.5_DT_MRN"
 			(at 21.59 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -22234,7 +22234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "_W_SBC:VFBGA200_10X14-5_DT_MRN"
+		(property "Footprint" "_W_SBC:VFBGA200_10X14.5_DT_MRN"
 			(at 43.18 30.48 0)
 			(hide yes)
 			(show_name no)

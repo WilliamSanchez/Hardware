@@ -1,2 +1,6 @@
 **/*.zip
 
+
+# Generated history files
+**/.history
+**/.history_trim

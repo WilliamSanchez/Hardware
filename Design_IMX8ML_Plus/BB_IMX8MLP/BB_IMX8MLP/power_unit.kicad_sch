@@ -3836,6 +3836,37 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 134.366 119.38 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "9b496205-a8fe-45ca-8731-96baf5dabe13")
+	)
+	(text "1 CTRL_RECOVERY_MICO	I\n2 CTRL_PWR_BTN_MICO		I	(ON/OFF)\n3 CTRL_FORCE_OFF_MICO	O\n4 CTRL_WAKE1_MICO		I\n5 CTRL_PWR_EN_MOCI		O\n6 CTRL_SLEEP_MOCI		O\n7 CTRL_RESET_MOCI		O	(Reset Devices)\n8 CTRL_RESET_MICO		I	(PMIC_RST_B)\n\n"
+		(exclude_from_sim no)
+		(at 209.042 30.988 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+			(justify left)
+		)
+		(uuid "a7ab5d2f-3b5b-4ab3-9abe-c6e5d93c9073")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 51.562 131.064 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "eb90f784-4e30-4915-924b-5caddd577ea1")
+	)
 	(junction
 		(at 69.85 52.07)
 		(diameter 0)
@@ -11799,7 +11830,7 @@
 		)
 	)
 	(sheet
-		(at 198.12 46.99)
+		(at 215.265 83.82)
 		(size 64.77 33.02)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11815,7 +11846,7 @@
 		)
 		(uuid "343bab02-0dbe-44a2-ba41-96a54d4cb02f")
 		(property "Sheetname" "power_5v"
-			(at 198.12 45.9134 0)
+			(at 215.265 82.7434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11826,7 +11857,7 @@
 			)
 		)
 		(property "Sheetfile" "power_5v.kicad_sch"
-			(at 198.12 80.8866 0)
+			(at 215.265 117.7166 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11845,7 +11876,7 @@
 		)
 	)
 	(sheet
-		(at 199.39 97.79)
+		(at 215.9 128.27)
 		(size 63.5 31.75)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11861,7 +11892,7 @@
 		)
 		(uuid "583f6650-5c67-445a-815c-965c2c738d37")
 		(property "Sheetname" "power_3V3_1V8_1V2"
-			(at 199.39 96.7134 0)
+			(at 215.9 127.1934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11872,7 +11903,7 @@
 			)
 		)
 		(property "Sheetfile" "Power_3V3_1V8_1V2.kicad_sch"
-			(at 199.39 130.4166 0)
+			(at 215.9 160.8966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -3666,6 +3666,36 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "USB_1_EN"
+		(exclude_from_sim no)
+		(at 180.34 37.084 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b4a4bcc2-fad5-4bf6-acf2-4d222329e88a")
+	)
+	(text "USB_1_OC#"
+		(exclude_from_sim no)
+		(at 177.8 32.004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d3348c9c-9dfb-43a9-9e11-acc8a23092a1")
+	)
+	(text "USB_1_ID"
+		(exclude_from_sim no)
+		(at 132.842 79.248 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d74f1e13-88f2-426f-aa65-723b6d9339c1")
+	)
 	(junction
 		(at 266.7 22.86)
 		(diameter 0)
@@ -4012,6 +4042,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 97.79) (xy 153.67 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "068f1a5d-bf44-40de-a7a2-f41105294828")
+	)
+	(wire
+		(pts
 			(xy 113.03 40.64) (xy 113.03 43.18)
 		)
 		(stroke
@@ -4309,6 +4349,16 @@
 			(type default)
 		)
 		(uuid "1ca274f1-a36b-4150-9d01-c5f4e454717e")
+	)
+	(wire
+		(pts
+			(xy 142.24 92.71) (xy 153.67 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d2a9196-235b-4f4f-8487-c3957c3756e3")
 	)
 	(wire
 		(pts
@@ -5562,7 +5612,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 31.75) (xy 199.39 31.75)
+			(xy 193.04 31.75) (xy 199.39 31.75)
 		)
 		(stroke
 			(width 0)
@@ -6142,6 +6192,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 95.25) (xy 153.67 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce8ae604-87ab-4455-8d36-6ab593cdaac7")
+	)
+	(wire
+		(pts
 			(xy 220.98 120.65) (xy 229.87 120.65)
 		)
 		(stroke
@@ -6670,6 +6730,16 @@
 		)
 		(uuid "233eb7b6-ced6-4df7-874c-59c8459cafd5")
 	)
+	(label "USB_1_OC#"
+		(at 153.67 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "26fe4239-fb17-4800-8f1e-a17d4da90fea")
+	)
 	(label "USBH1SSTX+"
 		(at 227.33 144.78 0)
 		(effects
@@ -6770,15 +6840,15 @@
 		)
 		(uuid "7bc66910-d8e5-48d1-9954-22a03316420e")
 	)
-	(label "USB_1_EN"
-		(at 194.31 36.83 180)
+	(label "USB_1_ID"
+		(at 153.67 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "7c224e5e-6714-490c-8b58-5d9a115dcf39")
+		(uuid "8a9e1664-4b34-4f30-9d27-f0f3e46bfafc")
 	)
 	(label "USB_1_VBUS"
 		(at 257.81 50.8 180)
@@ -6819,6 +6889,16 @@
 			(justify left bottom)
 		)
 		(uuid "ad435327-e222-43cb-952b-6523bcfccf9a")
+	)
+	(label "USB_1_EN"
+		(at 153.67 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "afe6d8a2-9c45-4569-8d6a-d137a9b89aa7")
 	)
 	(label "VBUSH_2"
 		(at 85.09 129.54 180)
@@ -6909,26 +6989,6 @@
 			(justify left bottom)
 		)
 		(uuid "da46e68c-962c-4d6a-803c-cf7dc1b04340")
-	)
-	(label "USB_1_ID"
-		(at 146.05 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "defb6f93-6476-40c6-9db0-c267499c81f3")
-	)
-	(label "USB_1_OC#"
-		(at 194.31 31.75 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e29e66e0-f859-425d-b8d4-950eb22aa5be")
 	)
 	(label "1v8"
 		(at 153.67 67.31 0)
@@ -7045,6 +7105,30 @@
 		(uuid "37f89843-5b90-4301-afa5-7847aed76403")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 67.0726 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB1_ID"
+		(shape input)
+		(at 142.24 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "384b753a-3cff-4fe4-bdb8-adb1df0e13bb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.6992 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7320,6 +7404,30 @@
 			)
 		)
 	)
+	(global_label "USB1_ID"
+		(shape input)
+		(at 146.05 78.74 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "78f1a161-5788-41eb-884d-b51de7d3bf07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.5092 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USB1_TX_N"
 		(shape input)
 		(at 193.04 142.24 180)
@@ -7333,6 +7441,30 @@
 		(uuid "7a0b656b-fb32-4b38-81f9-986930f6ae7e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 182.514 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB1_EN"
+		(shape input)
+		(at 142.24 97.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "83e6bb8e-6217-4ec9-a5e8-55f1ecf9e428")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.223 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7392,6 +7524,30 @@
 			)
 		)
 	)
+	(global_label "USB1_EN"
+		(shape input)
+		(at 194.31 36.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "9221ac32-5684-4268-9917-fa83aa5d6ece")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.293 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USBH2_SSRX-"
 		(shape input)
 		(at 46.99 142.24 180)
@@ -7405,6 +7561,30 @@
 		(uuid "9d5def35-73ce-4e43-b9be-4ce1eeafe898")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 33.7825 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "USB1_OC"
+		(shape input)
+		(at 142.24 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "ccc6a4e8-4c79-47c4-bed2-a1fb6a97eb94")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.1278 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7461,6 +7641,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "USB1_OC"
+		(shape input)
+		(at 193.04 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "eed080a9-b390-45dc-acf7-17cce6b7c90a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.9278 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)

@@ -5,6 +5,17 @@
 	(uuid "00047247-0992-47c4-af4b-1103475c5630")
 	(paper "A4")
 	(lib_symbols)
+	(text "CK_t/CK_C Clock Min= Short as possible Max = 200ps.\n\nLength max = (2.54*200)/145 = 3.5cm "
+		(exclude_from_sim no)
+		(at 122.428 41.402 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "835fdae5-b1d1-4347-b46f-fef1cfb30de8")
+	)
 	(sheet
 		(at 120.65 31.75)
 		(size 66.04 50.8)

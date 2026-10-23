@@ -1,0 +1,105 @@
+(footprint "X1-DFN1006-3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -3.05 7.95 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "570372fb-acf0-4b85-a012-a4230cac593f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "X1-DFN1006-3"
+		(at -3.05 9.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ad1f3c12-352e-49cc-aeae-a71a2f74acaa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -3.05 8.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9fcc0b50-1e34-4a00-8aa2-46f3b819564a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -3.05 8.45 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3f1cfd53-a043-42f4-9329-9b913a03d150")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.15 -0.15)
+		(end 0.85 0.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "60d034a1-4839-4034-8a8f-7fbe9d5b6237")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -3.05 10.95 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e564a50e-303d-46eb-9cb5-ec09f98cba59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 0.7 -0.025 270)
+		(size 0.15 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "50c98d39-9135-404e-bee0-ddf8f7f8c164")
+	)
+	(pad "2" smd roundrect
+		(at 0.7 0.325 270)
+		(size 0.15 0.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "2609e428-fa8f-4080-bf5e-65d987ff50a1")
+	)
+	(pad "3" smd roundrect
+		(at 0 0.15 180)
+		(size 0.25 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(chamfer_ratio 0.2)
+		(chamfer)
+		(uuid "1c7f2acd-9265-4d6b-bbed-85d3735df8ac")
+	)
+	(embedded_fonts no)
+)
