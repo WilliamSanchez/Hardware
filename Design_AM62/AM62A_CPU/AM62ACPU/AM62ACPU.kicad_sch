@@ -1,0 +1,136 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8d8171a0-ac70-446c-a440-c748e8b80d2f")
+	(paper "A4")
+	(lib_symbols)
+	(text "XC7A50T-2FGG484C"
+		(exclude_from_sim no)
+		(at 69.088 50.038 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "2d8722d6-4fcd-482c-8ce8-61b82b4734c7")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 43.434 53.086 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+		)
+		(uuid "823fd1f1-d160-495d-ac3a-4be79a9f4520")
+	)
+	(text "AM62A74AUMHAAMBR"
+		(exclude_from_sim no)
+		(at 208.28 49.784 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "ed279178-cf0e-4082-b941-3cb6ea8970cc")
+	)
+	(sheet
+		(at 26.67 42.545)
+		(size 108.585 121.92)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.125)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "14c91531-1b09-46af-8928-d9a295c0ec1d")
+		(property "Sheetname" "FPGA"
+			(at 26.67 41.2321 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fpga.kicad_sch"
+			(at 26.67 165.5279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AM62ACPU"
+				(path "/8d8171a0-ac70-446c-a440-c748e8b80d2f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 167.005 43.18)
+		(size 109.855 111.76)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b13e8297-1d19-4013-bce9-6a192f21f4fe")
+		(property "Sheetname" "MicroProcessor"
+			(at 167.005 41.8534 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Microprocessor.kicad_sch"
+			(at 167.005 156.0166 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.5 2.5)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AM62ACPU"
+				(path "/8d8171a0-ac70-446c-a440-c748e8b80d2f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
