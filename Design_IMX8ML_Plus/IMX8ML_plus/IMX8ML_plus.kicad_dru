@@ -1,0 +1,10 @@
+(version 1)
+(rule "DDR data delay matching"
+(condition "A.hasNetclass('Diff85')")
+(constraint length (min 104ps) (opt 105ps) (max 107ps)))
+(rule "DDR differential skew"
+(condition "A.hasNetclass('Diff85')")
+(constraint skew (max 1ps)))
+(rule "DDR data delay matching"
+(condition "A.hasNetclass('Single50')")
+(constraint length (min 50ps) (opt 105ps) (max 160ps)))

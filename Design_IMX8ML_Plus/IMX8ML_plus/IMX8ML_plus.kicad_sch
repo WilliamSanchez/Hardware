@@ -5,9 +5,9 @@
 	(uuid "1e0dca60-79b3-4b5b-ab8f-7b2adbc68a5f")
 	(paper "A4")
 	(lib_symbols)
-	(text "Total Signal propagation\n\ntsp = tpd*transmission_line_length [ns/ps per inch or cm]\n\ntpd = sqrt(Er)/Vc\n\nExemplo: ISOLA-370HR\n\nEr = 4,0\nErff = 2,92	---> Erff = 0,64*Er+0,36\nVc = 11,8 in/ns\n\nVmicrostrip = Vc/sqrt(Erff) = 6,90 in/ns\nVstripline = Vc/sqrt(Er) = 5,90 in/ns\n\ntpd microstrip = 1/Vmicrostrip = 145 ps/in\ntpd stripline = 1/Vstripine = 170 ps/in\n\n1/145[in/ps]*2,54[cm/in]*200[ps] = 3,5cm"
+	(text "Total Signal propagation\n\ntsp = tpd*transmission_line_length [ns/ps per inch or cm]\n\ntpd = sqrt(Er)/Vc\n\nExemplo: ISOLA-370HR\n\nEr = 4,0\nErff = 2,92	---> Erff = 0,64*Er+0,36\nVc = 11,8 in/ns\n\nVmicrostrip = Vc/sqrt(Erff) = 6,90 in/ns\nVstripline = Vc/sqrt(Er) = 5,90 in/ns\n\ntpd microstrip = 1/Vmicrostrip = 145 ps/in\ntpd stripline = 1/Vstripline = 170 ps/in\n\n1/145[in/ps]*2,54[cm/in]*200[ps] = 3,5cm"
 		(exclude_from_sim no)
-		(at 170.434 76.962 0)
+		(at 170.942 86.106 0)
 		(effects
 			(font
 				(size 2 2)

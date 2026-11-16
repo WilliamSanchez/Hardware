@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.5,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -63,7 +63,7 @@
           "min_clearance": 0.1,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 0,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -88,8 +88,8 @@
         "copper_sliver": "warning",
         "courtyards_overlap": "error",
         "creepage": "error",
-        "diff_pair_gap_out_of_range": "error",
-        "diff_pair_uncoupled_length_too_long": "error",
+        "diff_pair_gap_out_of_range": "warning",
+        "diff_pair_uncoupled_length_too_long": "warning",
         "drill_out_of_range": "error",
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
@@ -124,7 +124,7 @@
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
-        "skew_out_of_range": "error",
+        "skew_out_of_range": "warning",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
         "text_height": "warning",
@@ -147,7 +147,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.08128,
+        "min_clearance": 0.05,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.0,
         "min_groove_width": 0.0,
@@ -160,7 +160,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2032,
-        "min_track_width": 0.08128,
+        "min_track_width": 0.1,
         "min_via_annular_width": 0.1016,
         "min_via_diameter": 0.4064,
         "solder_mask_clearance": 0.0,
@@ -181,6 +181,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -192,6 +193,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -203,6 +205,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -246,14 +249,6 @@
         {
           "diameter": 0.0,
           "drill": 0.0
-        },
-        {
-          "diameter": 0.3,
-          "drill": 0.15
-        },
-        {
-          "diameter": 0.4064,
-          "drill": 0.2032
         }
       ],
       "zones_allow_external_fillets": false
@@ -496,6 +491,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -549,13 +545,33 @@
         "microvia_drill": 0.1,
         "name": "Default_Kicad",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.05,
+        "diff_pair_gap": 0.2032,
+        "diff_pair_width": 0.1717,
+        "name": "Diff85",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "85_Ohms",
+        "via_diameter": 0.4064,
+        "via_drill": 0.2032
+      },
+      {
+        "name": "Single50",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "50_Ohms"
       }
     ],
     "meta": {
@@ -563,34 +579,28 @@
     },
     "net_colors": {
       "GND": "rgb(143, 255, 61)",
+      "PM_VDDA_1V8": "rgb(102, 255, 83)",
       "PM_VDD_3V3": "rgb(49, 68, 255)",
       "PM_VDD_ARM": "rgb(44, 57, 255)",
       "PM_VDD_SoC": "rgb(255, 52, 147)",
-      "SDC2_CMD": "rgb(173, 31, 255)",
-      "SDC2_DATA0": "rgb(173, 31, 255)",
-      "SDC2_DATA1": "rgb(173, 31, 255)",
-      "SDC2_DATA2": "rgb(173, 31, 255)",
-      "SDC2_DATA3": "rgb(173, 31, 255)",
-      "SDC2_RESET_B": "rgb(173, 31, 255)",
-      "SDC2_WP": "rgb(173, 31, 255)",
       "VDD_SYS": "rgb(255, 7, 0)"
     },
-    "netclass_assignments": null,
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_CK_A+"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_CK_A-"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_CK_B+"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_CK_B-"
       },
       {
@@ -658,35 +668,35 @@
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA3_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA8_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA9_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA10_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA11_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA12_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA13_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA14_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA15_A"
       },
       {
@@ -710,35 +720,35 @@
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA7_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA0_B"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA1_B"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA2_B"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA3_B"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA4_B"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA5_B"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA6_B"
       },
       {
-        "netclass": "Default",
+        "netclass": "Single50",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_DATA7_B"
       },
       {
@@ -798,35 +808,35 @@
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_CKE0_A"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS1_A-"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS1_A+"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS0_A-"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS0_A+"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS1_B+"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS1_B-"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS0_B+"
       },
       {
-        "netclass": "Default",
+        "netclass": "Diff85",
         "pattern": "/Processor/Up_memorie_lpddr4/DRAM_SDQS0_B-"
       },
       {
@@ -1081,7 +1091,7 @@
         "uuid": "1e0dca60-79b3-4b5b-ab8f-7b2adbc68a5f"
       }
     ],
-    "used_designators": "Q1",
+    "used_designators": "J3,Q1",
     "variants": []
   },
   "sheets": [
@@ -1147,6 +1157,43 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 6125300,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 150586
+          }
+        ],
+        "profile_name": "50Ohms",
+        "target_impedance": 50.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      },
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 6013500,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 27310
+          }
+        ],
+        "profile_name": "85Ohms",
+        "target_impedance": 85.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      }
+    ]
   }
 }

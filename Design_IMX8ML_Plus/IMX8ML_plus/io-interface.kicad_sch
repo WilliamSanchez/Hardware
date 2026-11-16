@@ -10873,6 +10873,16 @@
 		)
 		(uuid "2ef2425b-b08a-440d-bdac-431a2ad297b0")
 	)
+	(text "DBG_UART_A53_RX"
+		(exclude_from_sim no)
+		(at 259.08 122.428 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "310f3f2c-85d9-49f8-aa58-168823102af0")
+	)
 	(text "PCIe_1_RESET#"
 		(exclude_from_sim no)
 		(at 256.794 68.58 0)
@@ -11103,6 +11113,16 @@
 		)
 		(uuid "982d26b2-1789-48ed-884b-649467e9b92b")
 	)
+	(text "DBG_UART_M7_RX"
+		(exclude_from_sim no)
+		(at 258.318 132.588 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "98ec5868-5eaa-4948-865a-87cc9b35ea1a")
+	)
 	(text "I2S_1_SYNC"
 		(exclude_from_sim no)
 		(at 151.384 76.708 0)
@@ -11192,6 +11212,26 @@
 			)
 		)
 		(uuid "cff4f726-62ae-42f6-b05e-ee9e29529852")
+	)
+	(text "DBG_UART_A53_TX"
+		(exclude_from_sim no)
+		(at 259.08 124.714 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d34e4adf-c422-412d-9122-04db2472bc54")
+	)
+	(text "DBG_UART_M7_TX"
+		(exclude_from_sim no)
+		(at 258.318 134.874 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d6a7f36b-a81d-4897-b583-78a22c41b66e")
 	)
 	(text "SD1_DATA7"
 		(exclude_from_sim no)

@@ -15887,7 +15887,7 @@
 				)
 			)
 		)
-		(property "Value" "Front_Right"
+		(property "Value" "HRS_DF40C-100DS-0.4V_51_"
 			(at 67.31 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15897,7 +15897,7 @@
 				)
 			)
 		)
-		(property "Footprint" "_W_SBC:HRS_DF40C-100DP-0.4V_51_"
+		(property "Footprint" "_W_SBC:HIROSE_DF40C-100DS-0.4V_51_"
 			(at 67.31 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -16398,6 +16398,7 @@
 	(symbol
 		(lib_id "DF40C-80DP-0.4V_51_:DF40C-80DP-0.4V_51_")
 		(at 212.09 72.39 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16416,7 +16417,7 @@
 				)
 			)
 		)
-		(property "Value" "DF40C-80DP-0.4V_51_"
+		(property "Value" "DF40C-80DS-0.4V_51_"
 			(at 212.09 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16426,7 +16427,7 @@
 				)
 			)
 		)
-		(property "Footprint" "_W_SBC:HRS_DF40C-80DP-0.4V_51_"
+		(property "Footprint" "_W_SBC:HRS_DF40C-80DS-0.4V_51_"
 			(at 212.09 72.39 0)
 			(hide yes)
 			(show_name no)
