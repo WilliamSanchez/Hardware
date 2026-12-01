@@ -149,7 +149,7 @@
         "max_error": 0.005,
         "min_clearance": 0.05,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.0,
+        "min_copper_edge_clearance": 1.0,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.1016,
         "min_hole_to_hole": 0.1016,
@@ -251,7 +251,7 @@
           "drill": 0.0
         }
       ],
-      "zones_allow_external_fillets": false
+      "zones_allow_external_fillets": true
     },
     "ipc2581": {
       "bom_rev": "",
@@ -1091,7 +1091,7 @@
         "uuid": "1e0dca60-79b3-4b5b-ab8f-7b2adbc68a5f"
       }
     ],
-    "used_designators": "J3,Q1",
+    "used_designators": "#PWR186-190,C162-163,D3,J3-4,J6,Q1,R44",
     "variants": []
   },
   "sheets": [

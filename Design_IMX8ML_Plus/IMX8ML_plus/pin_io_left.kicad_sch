@@ -9812,7 +9812,7 @@
 	)
 	(global_label "CLKIN1"
 		(shape input)
-		(at 104.14 40.64 0)
+		(at 104.14 43.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9822,7 +9822,7 @@
 		)
 		(uuid "509ba693-d6dd-4698-bf18-8fa0e0838e24")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.7136 40.64 0)
+			(at 111.7136 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11132,7 +11132,7 @@
 	)
 	(global_label "CLKOUT1"
 		(shape input)
-		(at 104.14 43.18 0)
+		(at 104.14 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11142,7 +11142,7 @@
 		)
 		(uuid "c90685d7-6075-4854-9e73-568f2d5c320c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.0469 43.18 0)
+			(at 113.0469 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
