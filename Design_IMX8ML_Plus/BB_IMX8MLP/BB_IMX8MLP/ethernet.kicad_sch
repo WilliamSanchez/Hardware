@@ -11004,7 +11004,7 @@
 		)
 		(uuid "14ab1c85-1776-4d3d-bdeb-fbf22ee0c74b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.5732 118.11 0)
+			(at 132.6356 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11040,7 +11040,7 @@
 			)
 		)
 	)
-	(global_label "ETH_2_RGMII_INT#"
+	(global_label "ENET_RGMII_INT#"
 		(shape input)
 		(at 123.19 110.49 0)
 		(fields_autoplaced yes)
@@ -11052,7 +11052,7 @@
 		)
 		(uuid "26fdac07-1275-4af1-88bf-866b9071fb21")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.8737 110.49 0)
+			(at 138.0642 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

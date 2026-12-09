@@ -2125,55 +2125,15 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "I2S_1_D_OUT"
+	(text "AUDIO"
 		(exclude_from_sim no)
-		(at 33.528 91.694 0)
+		(at 36.83 87.884 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "6a01203d-c97b-48f0-bf50-945911edb757")
-	)
-	(text "I2S_1_MCLK"
-		(exclude_from_sim no)
-		(at 34.036 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8219b575-6e0d-46fe-b162-12fef4752eb2")
-	)
-	(text "I2S_1_SYNC"
-		(exclude_from_sim no)
-		(at 34.036 84.074 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "a8f901e2-6c41-4647-a8cd-66d68373a14e")
-	)
-	(text "I2S_1_D_IN"
-		(exclude_from_sim no)
-		(at 35.306 88.646 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "dd0f77e9-d4c9-4cba-a490-486fef291d43")
-	)
-	(text "I2S_1_BCLK"
-		(exclude_from_sim no)
-		(at 34.036 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "e2bdc200-6a65-407b-aab1-23622ac47d69")
+		(uuid "308ae42a-c7a4-4054-88bf-47e70a895440")
 	)
 	(junction
 		(at 83.82 171.45)
@@ -4661,18 +4621,43 @@
 		)
 		(uuid "fd85521f-c2d9-4fe7-a2a5-9c993b4ab43a")
 	)
-	(global_label "SAI5_MCLK"
+	(global_label "I2S_1_D_OUT"
 		(shape input)
-		(at 50.8 86.36 180)
+		(at 50.8 91.44 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify right)
 		)
-		(uuid "05293bc3-93f9-4b90-9404-1e886e229b72")
+		(uuid "0987a901-dec2-4834-9845-1f1c83e2a3e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.5597 88.9 0)
+			(at 38.9735 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "I2S_1_D_IN"
+		(shape input)
+		(at 50.8 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "43f19f10-795a-4223-8782-8fd103be760a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.3068 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4708,18 +4693,19 @@
 			)
 		)
 	)
-	(global_label "SAI1_MCLK"
+	(global_label "I2S_1_SYNC"
 		(shape input)
-		(at 50.8 96.52 180)
+		(at 50.8 83.82 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify right)
 		)
-		(uuid "5ba1e75b-1951-4c5a-aa98-8928ec3e8efa")
+		(uuid "5edb71c4-d04d-442e-88b9-6128c7c2e831")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.5597 99.06 0)
+			(at 39.7354 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4755,9 +4741,9 @@
 			)
 		)
 	)
-	(global_label "SAI1_RXD0"
+	(global_label "I2S_1_MCLK"
 		(shape input)
-		(at 50.8 88.9 180)
+		(at 50.8 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4765,9 +4751,9 @@
 			)
 			(justify right)
 		)
-		(uuid "670a6111-f041-4e21-bf63-052561186b0a")
+		(uuid "86111f28-d6fe-4aff-8f47-447c0a2c4f48")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.5449 88.9 0)
+			(at 39.6401 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4779,41 +4765,19 @@
 			)
 		)
 	)
-	(global_label "SAI5_RXFS"
+	(global_label "I2S_1_BCLK"
 		(shape input)
-		(at 50.8 91.44 180)
+		(at 50.8 86.36 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1 1)
 			)
 			(justify right)
 		)
-		(uuid "c1ecf2bf-9711-4b80-9d22-1ab32d2b2153")
+		(uuid "b0d4d64a-d823-4039-8d58-741c68ffd4c9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.7502 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SAI5_RXD1"
-		(shape input)
-		(at 50.8 83.82 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "e9a63076-e6ca-4cfc-a275-2f52d72dc88f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.6073 86.36 0)
+			(at 39.783 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

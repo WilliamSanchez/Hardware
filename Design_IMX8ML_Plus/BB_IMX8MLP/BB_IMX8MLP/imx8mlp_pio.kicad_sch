@@ -5,8 +5,189 @@
 	(uuid "28a1a5e0-b5cd-4830-88d9-ffd66b74be28")
 	(paper "A4")
 	(lib_symbols)
+	(text "[A7]	GPIO1_IO00\n[E8]	GPIO1_IO01\n[B6]*	GPIO1_IO02	-> WDOG_B (pMIC)\n[D6]*	GPIO1_IO03	-> PMC_nINT (pMIC)\n[E6]*	GPIO1_IO04	-> SD2_VSEL (pMIC)\n[B4]	GPIO1_IO05\n[A3]	GPIO1_IO06\n[F6]	GPIO1_IO07	-> GPIO5_CSI\n[A8]	GPIO1_IO08	-> GPIO6_CSI\n[B9]	GPIO1_IO09	\n[B7]*	GPIO1_IO10	-> USB_1_ID\n[D8]	GPIO1_IO11	-> PWM2\n[A5]*	GPIO1_IO12	-> USB_1_EN\n[A6]*	GPIO1_IO13	-> USB_1_OC\n[A4]*	GPIO1_IO14	-> USB_2_EN\n[B5]	GPIO1_IO15	-> CS1_MCLK\n\n[E12]*	SAI1_MCLK	-> I2S_1_MCLK\n[AH8]	SAI1_RXC	-> GPIO_8_CSI\n[AJ9]	SAI1_RXFS	-> CTRL_WAKE1_MICO\n[AJ12]	SAI1_TXC\n[AF12]	SAI1_TXFS\n[AC10]	SAI1_RXD0	-> I2S_2_D_IN\n[AF10]	SAI1_RXD1	-> GPIO_7_CSI\n[AJ13]	SAI1_TXD7	-> PCIe_1_RESET\n[AJ15]*	SAI2_MCLK	-> CAN2_RX\n[AH16]*	SAI2_TXD0	-> CAN2_TX\n[AH15]*	SAI2_TXC	-> CAN1_RX\n[AJ16]*	SAI2_RXC	-> CAN1_TX\n[AH17]	SAI2_RXFS	-> GPIO_9_DSI\n[AJ17]*	SAI2_TXFS	-> UART1_RTS\n[AJ14]*	SAI2_RXD0	-> UART1_CTS\n[AJ20]	SAI3_MCLK	-> USB_2_OC\n[AJ18]	SAI3_RXC	-> CTRL_SLEEP_MOCI\n[AF18]	SAI3_RXD	-> I2S_2_D_IN\n[AJ19]	SAI3_RXFS	-> GPIO_10_DSI\n[AH19]	SAI3_TXC	-> I2S_2_BCLK\n[AH18]	SAI3_TXD	-> I2S_2_D_OUT\n[AC16]	SAI3_TXFS	-> I2S_2_SYNC\n[AE16]	SAI5_RXD0\n[AD16]	SAI5_RXD1\n[AF16]*	SAI5_RXD2	-> I2S_1_SYNC\n[AE14]	SAI5_RXD3\n[AF14]*	SAI5_MCLK	-> I2S_1_BCLK	\n[AD14]	SAI5_RXC	-> PWM_3_DSI\n[AC14]*	SAI5_RXFS	-> I2S_1_D_OUT\n"
+		(exclude_from_sim no)
+		(at 173.228 84.582 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "8167034c-e75d-4c5e-aaf8-1050d7a2787b")
+	)
+	(text "ETH_2_RGMII__INT#"
+		(exclude_from_sim no)
+		(at 90.17 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "98a1e217-0746-414d-9620-b8be09878e76")
+	)
+	(wire
+		(pts
+			(xy 119.38 58.42) (xy 110.49 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04fbb30a-931e-4a8d-b471-4b03a6b910de")
+	)
+	(wire
+		(pts
+			(xy 119.38 55.88) (xy 110.49 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d43d059-19a5-4926-85b6-27027d5c60e9")
+	)
+	(wire
+		(pts
+			(xy 119.38 60.96) (xy 110.49 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f042cef-6709-4fac-99cd-30d8b31d1322")
+	)
+	(wire
+		(pts
+			(xy 119.38 52.07) (xy 110.49 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae8308f0-e112-44da-9148-6488354e8361")
+	)
+	(global_label "EARC_AUX"
+		(shape input)
+		(at 110.49 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "616c8472-b18a-41e8-b153-8f26261a7e4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.8212 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "NAND_DQS_PINOUT"
+		(shape input)
+		(at 111.76 68.58 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "8835fc4e-bb9a-41d9-97dd-0793375c1468")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127.9673 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SAI1_TXD6"
+		(shape input)
+		(at 110.49 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "8bd41ff8-3ccd-41cd-bf2a-61d0bc0bb9bb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.473 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "EARC_P_UTIL"
+		(shape input)
+		(at 110.49 60.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "a21fc5ac-b552-4421-a618-81e111bf0db4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.8212 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "EARC_N_HPD"
+		(shape input)
+		(at 110.49 58.42 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d69a84a7-677c-444c-ac23-e42c722d1797")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 98.8212 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(sheet
-		(at 26.67 26.035)
+		(at 24.765 19.685)
 		(size 109.22 140.335)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +203,7 @@
 		)
 		(uuid "1d60f035-0f28-465e-b9ad-baa96092a082")
 		(property "Sheetname" "Connector_Right"
-			(at 26.67 24.9584 0)
+			(at 24.765 18.6084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +214,7 @@
 			)
 		)
 		(property "Sheetfile" "connector_right.kicad_sch"
-			(at 26.67 167.2466 0)
+			(at 24.765 160.8966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52,7 +233,7 @@
 		)
 	)
 	(sheet
-		(at 157.48 27.305)
+		(at 166.37 23.495)
 		(size 113.03 132.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +249,7 @@
 		)
 		(uuid "5edc45a9-d45b-4bfe-a70e-ddce03847b00")
 		(property "Sheetname" "Connector_Left"
-			(at 157.48 26.2284 0)
+			(at 166.37 22.4184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +260,7 @@
 			)
 		)
 		(property "Sheetfile" "connector_left.kicad_sch"
-			(at 157.48 160.2616 0)
+			(at 166.37 156.4516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

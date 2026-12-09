@@ -8566,7 +8566,7 @@
 	)
 	(text "I2S1"
 		(exclude_from_sim no)
-		(at 118.872 184.15 0)
+		(at 119.126 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9500,7 +9500,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 166.37) (xy 102.87 166.37)
+			(xy 123.19 195.58) (xy 114.3 195.58)
 		)
 		(stroke
 			(width 0)
@@ -10822,7 +10822,7 @@
 	)
 	(global_label "HDMI_DDC_SDA"
 		(shape input)
-		(at 101.6 35.56 0)
+		(at 101.6 30.48 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10832,7 +10832,7 @@
 		)
 		(uuid "079acbba-7cd3-4000-93ec-51ccea9f9f88")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.8879 35.56 0)
+			(at 114.8879 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10918,7 +10918,7 @@
 	)
 	(global_label "HDMI_TX0_P"
 		(shape input)
-		(at 101.6 58.42 0)
+		(at 101.6 53.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10928,7 +10928,7 @@
 		)
 		(uuid "1010bb1a-c8e4-4805-869a-eb6a13e0df4b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7451 58.42 0)
+			(at 112.7451 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10990,7 +10990,7 @@
 	)
 	(global_label "HDMI_TXC_N"
 		(shape input)
-		(at 101.6 68.58 0)
+		(at 101.6 43.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11000,7 +11000,7 @@
 		)
 		(uuid "12d62f16-132d-44ea-b688-e4fab439a3a8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.8403 68.58 0)
+			(at 112.8403 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11158,7 +11158,7 @@
 	)
 	(global_label "HDMI_TX0_N"
 		(shape input)
-		(at 101.6 60.96 0)
+		(at 101.6 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11168,7 +11168,7 @@
 		)
 		(uuid "1d2a06b5-f2ae-472e-a692-b6bebaa1aa6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7927 60.96 0)
+			(at 112.7927 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11302,7 +11302,7 @@
 	)
 	(global_label "TXRXD_N"
 		(shape input)
-		(at 58.42 111.76 180)
+		(at 58.42 114.3 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11312,7 +11312,7 @@
 		)
 		(uuid "272f96a7-8cf6-41c1-a0d4-30d17d059db9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.6559 111.76 0)
+			(at 49.6559 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11374,7 +11374,7 @@
 	)
 	(global_label "HDMI_CEC"
 		(shape input)
-		(at 101.6 27.94 0)
+		(at 101.6 35.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11384,7 +11384,7 @@
 		)
 		(uuid "2a658c8c-051c-4be9-9729-aa57e1cefda8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.2213 27.94 0)
+			(at 111.2213 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11542,7 +11542,7 @@
 	)
 	(global_label "HDMI_DDC_SCL"
 		(shape input)
-		(at 101.6 38.1 0)
+		(at 101.6 27.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11552,7 +11552,7 @@
 		)
 		(uuid "33b8c56c-8951-4c12-bee2-da36fc2bb59b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 114.8403 38.1 0)
+			(at 114.8403 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11566,7 +11566,7 @@
 	)
 	(global_label "TXRXB_N"
 		(shape input)
-		(at 58.42 127 180)
+		(at 58.42 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11576,7 +11576,7 @@
 		)
 		(uuid "35236b5c-9194-48aa-a418-4bc5e12aebe8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.6559 127 0)
+			(at 49.6559 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11734,17 +11734,17 @@
 	)
 	(global_label "SAI1_MCLK"
 		(shape input)
-		(at 102.87 166.37 0)
+		(at 114.3 195.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "39d60578-1ff9-4e05-8b8f-e460675254ee")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.1727 166.37 0)
+			(at 103.9973 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11752,7 +11752,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -11782,7 +11782,7 @@
 	)
 	(global_label "HDMI_TX2_N"
 		(shape input)
-		(at 101.6 45.72 0)
+		(at 101.6 66.04 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11792,7 +11792,7 @@
 		)
 		(uuid "3cf99d29-9123-4531-9f9f-6679fc3175db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7927 45.72 0)
+			(at 112.7927 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11825,30 +11825,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "GPIO_9_DSI"
-		(shape input)
-		(at 161.29 147.32 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "3fb78513-6776-43b7-b9eb-369680c8a4b3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 172.0689 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -12310,7 +12286,7 @@
 	)
 	(global_label "TXRXB_P"
 		(shape input)
-		(at 58.42 129.54 180)
+		(at 58.42 127 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12320,7 +12296,7 @@
 		)
 		(uuid "5ce4fdf1-6e8f-463f-a167-ceae10b927ab")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.7035 129.54 0)
+			(at 49.7035 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12718,7 +12694,7 @@
 	)
 	(global_label "HDMI_TXC_P"
 		(shape input)
-		(at 101.6 66.04 0)
+		(at 101.6 45.72 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12728,7 +12704,7 @@
 		)
 		(uuid "6d2eb29e-85bb-4a4c-b0fa-86d0894fbd5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7927 66.04 0)
+			(at 112.7927 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12934,7 +12910,7 @@
 	)
 	(global_label "HDMI_HPD"
 		(shape input)
-		(at 101.6 30.48 0)
+		(at 101.6 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12944,7 +12920,7 @@
 		)
 		(uuid "76fa7248-a530-4b3f-b571-cf03e845a537")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.3641 30.48 0)
+			(at 111.3641 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14470,17 +14446,17 @@
 	)
 	(global_label "I2S_1_MCLK"
 		(shape input)
-		(at 93.98 166.37 180)
+		(at 123.19 195.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d0ae53fa-7b01-49bc-ba1b-35ce27af084d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 82.8201 166.37 0)
+			(at 134.3499 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14488,7 +14464,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -14518,7 +14494,7 @@
 	)
 	(global_label "TXRXD_P"
 		(shape input)
-		(at 58.42 114.3 180)
+		(at 58.42 111.76 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14528,7 +14504,7 @@
 		)
 		(uuid "d1576780-4136-4e60-826f-565b90c019e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.7035 114.3 0)
+			(at 49.7035 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14638,7 +14614,7 @@
 	)
 	(global_label "HDMI_TX1_P"
 		(shape input)
-		(at 101.6 50.8 0)
+		(at 101.6 60.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14648,7 +14624,7 @@
 		)
 		(uuid "d86e4e4d-f514-46c6-91d8-93e2599856e6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7451 50.8 0)
+			(at 112.7451 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14926,7 +14902,7 @@
 	)
 	(global_label "HDMI_TX2_P"
 		(shape input)
-		(at 101.6 43.18 0)
+		(at 101.6 68.58 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14936,7 +14912,7 @@
 		)
 		(uuid "e88c3925-c903-4612-bae4-380ffc3c1c2d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7451 43.18 0)
+			(at 112.7451 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15286,7 +15262,7 @@
 	)
 	(global_label "HDMI_TX1_N"
 		(shape input)
-		(at 101.6 53.34 0)
+		(at 101.6 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15296,7 +15272,7 @@
 		)
 		(uuid "fcb95b60-5381-43b1-b28f-6b60e1b0dd22")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.7927 53.34 0)
+			(at 112.7927 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

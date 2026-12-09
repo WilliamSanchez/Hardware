@@ -5377,30 +5377,6 @@
 			)
 		)
 	)
-	(global_label "PCIe_RESET#"
-		(shape input)
-		(at 29.21 104.14 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "2d8fb3df-0e0c-486c-bd5a-41357f846760")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.2406 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "USBH4_D-"
 		(shape input)
 		(at 113.03 45.72 180)
@@ -5593,6 +5569,30 @@
 			)
 		)
 	)
+	(global_label "CTRL_WAKE1_MICO#"
+		(shape input)
+		(at 64.77 128.27 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "74078dfd-61bf-4c48-924b-69536c6a41a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.7394 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "I2C1_SDA"
 		(shape input)
 		(at 54.61 179.07 180)
@@ -5678,6 +5678,30 @@
 		(uuid "afe80a72-fb21-4091-a6fc-d09e7504948a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 201.9769 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PCIe_1_RESET#"
+		(shape input)
+		(at 29.21 104.14 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "b51d969e-41ab-4f2b-8ddf-f0311ce82743")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.5263 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
