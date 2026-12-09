@@ -142,7 +142,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 1.0,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -665,7 +665,7 @@
         "uuid": "8d8171a0-ac70-446c-a440-c748e8b80d2f"
       }
     ],
-    "used_designators": "U1-2",
+    "used_designators": "#PWR1-14,#PWR97-98,#PWR122-172,#PWR218-231,#PWR240,#PWR283,#PWR287,#PWR301-312,C65-68,C81-120,C142-153,C206-207,D1,FB4-13,J1,J5-7,R1-5,R42-43,R47-48,R58-59,R87-88,R122-123,R130-153,U1-8,U24-26,U49-51,Y2-3",
     "variants": []
   },
   "sheets": [
@@ -680,6 +680,26 @@
     [
       "b13e8297-1d19-4013-bce9-6a192f21f4fe",
       "MicroProcessor"
+    ],
+    [
+      "46d933fc-a788-4c5c-8f9d-c44a5aee67a6",
+      "Power Source"
+    ],
+    [
+      "47fe5c57-4f2c-4cc8-b3cc-8664e3ca9518",
+      "Boot Config"
+    ],
+    [
+      "fa5ea216-48da-4709-ae8b-029daadc5ced",
+      "Power Source"
+    ],
+    [
+      "201379cf-7969-455b-af4b-955bec58b60a",
+      "Ethernet"
+    ],
+    [
+      "2d69a127-4f58-4c9f-baaa-a085b9c6c15a",
+      "MCU Core Arm Cortex-R5F"
     ]
   ],
   "text_variables": {},
